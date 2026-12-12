@@ -1,11 +1,9 @@
 # Why: Demo for function and input/output
 def func1():
-    # Why: Placeholder function for structure
-    # utka
-    # utkasfjh
-    # jlfdjlj
-    # jrlfjl
-    print(func1)
+    result="Hello Everyone"
+    return result
+print(func1())
+    
 
 
 # Why: Show input/output in terminal
