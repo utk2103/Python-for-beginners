@@ -26,6 +26,7 @@ These keep the repo readable for someone three weeks into Python:
 - **Anything destructive needs `--dry-run`.** Scripts that move, rename, or delete files must be able to print their plan without touching disk.
 - **Leave one check behind.** If your script has real logic (a loop, a parser, a branch), add a few `assert` statements under `if __name__ == "__main__":` or a small `test_<name>.py`. No test frameworks needed.
 - **Notebooks: clear cell outputs before committing** if they're large or contain your local paths.
+- **Notebooks must run top to bottom.** CI executes every notebook your PR adds or changes. Check locally with Kernel → Restart & Run All. If a cell raises an error on purpose (to show a `TypeError`, say), give that cell the tag `raises-exception` (View → Cell Toolbar → Tags). Notebooks that call `input()` are skipped by CI because nobody is there to type.
 
 ## Fork → branch → PR
 
@@ -65,6 +66,7 @@ git push -u origin add-password-generator
 
 - [ ] Your script runs from the repo root: `python scripts/your_script.py`
 - [ ] Standard library only, or the new dependency is in `requirements.txt`
+- [ ] Notebooks run top to bottom on a fresh kernel
 - [ ] The issue's acceptance criteria are all ticked
 - [ ] One file per PR where possible — small diffs get merged faster
 - [ ] No unrelated reformatting of files you didn't need to change
