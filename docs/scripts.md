@@ -7,6 +7,7 @@ in their header. Run them from the repo root.
 | Script | What it does | Run it |
 |---|---|---|
 | [`01.TwoSum.py`](../scripts/01.TwoSum.py) | LeetCode-style **Two Sum** using a sort + two-pointer pass over `(value, index)` pairs; returns the original indices of the two numbers that add up to the target. Class only — no CLI; import `Solution` to reuse. | `python -c "import importlib.util as u; m=u.spec_from_file_location('s','scripts/01.TwoSum.py'); mod=u.module_from_spec(m); m.loader.exec_module(mod); print(mod.Solution().twoSum([2,7,11,15], 9))"` or paste into a scratch file |
+| [`address.py`](../scripts/address.py) | OOP aggregation demo: a `Customer` that *has an* `Address`, with a profile edit that updates both objects. Companion to the OOP notebooks. | `python scripts/address.py` |
 | [`argparse_1.py`](../scripts/argparse_1.py) | CLI arithmetic demo built on `argparse`: takes two ints and an `add`/`subtract`/`multiply` choice, prints the result. Shows `--help` and type-checked choices. | `python scripts/argparse_1.py 7 3 multiply` |
 | [`BinarySearch.py`](../scripts/BinarySearch.py) | Iterative binary search on a sorted list; searches for `4` in `[3,4,5,6,7,8,9]` and prints the index. | `python scripts/BinarySearch.py` |
 | [`check.py`](../scripts/check.py) | Scratch-pad demo used to learn terminal I/O in VS Code: prints "Hello world", reads one number via `input()`, and prints a movie list. | `python scripts/check.py` |

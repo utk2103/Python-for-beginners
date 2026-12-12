@@ -41,6 +41,7 @@ Work top to bottom. Each notebook is self-contained, so you can also jump straig
 | Notebook | Covers |
 |--|--|
 | [Python basics](notebooks/Python%20basics.ipynb) | variables, numeric/str/bool types, operators, I/O |
+| [Strings](notebooks/Strings.ipynb) | slicing, immutability, everyday methods, `split`/`join`, f-strings |
 | [Conditionals and booleans](notebooks/Conditionals%20and%20booleans.ipynb) | `if`/`elif`/`else`, truthiness, comparison chaining |
 | [Loops and iterators](notebooks/Loops%20and%20iterators.ipynb) | `for`, `while`, `range`, iterators vs iterables |
 | [Functions](notebooks/Function.ipynb) | arguments, defaults, return values, scope |
@@ -51,6 +52,9 @@ Work top to bottom. Each notebook is self-contained, so you can also jump straig
 |--|--|
 | [Lists](notebooks/pc_list.ipynb) | indexing, slicing, list methods, comprehensions |
 | [Dictionaries](notebooks/Dictionaries.ipynb) | key/value access, iteration, nesting |
+| [Tuples and sets](notebooks/Tuples_and_Sets.ipynb) | packing/unpacking, tuple vs list, set maths, fast membership |
+| [Comprehensions](notebooks/Comprehensions.ipynb) | list/dict/set comprehensions, filtering, generator expressions |
+| [Generators](notebooks/Generators.ipynb) | `yield`, `next`, lazy pipelines, endless sequences |
 
 ### 3. Real-world Python
 | Notebook | Covers |
@@ -59,8 +63,32 @@ Work top to bottom. Each notebook is self-contained, so you can also jump straig
 | [File handling + serialization (1)](notebooks/File%20Handling%20%2B%20Serialization%20%26%20Deserialization-1.ipynb) | reading/writing files, modes, context managers |
 | [File handling + serialization (2)](notebooks/File%20Handling%20%2B%20Serialization%20%26%20Deserialization-2.ipynb) | JSON and `pickle` round-trips |
 | [Decorators & namespaces](Decorators%20%26%20Namespaces/Decorators%20%26%20Namespaces.ipynb) | closures, `@decorator`, LEGB scope rules |
+| [Context managers](notebooks/Context_Managers.ipynb) | what `with` does, `__enter__`/`__exit__`, `@contextmanager` |
+| [Modules and packages](notebooks/Modules_and_Packages.ipynb) | `import`, `__name__ == "__main__"`, packages, `venv`, `pip` |
+| [Regular expressions](notebooks/Regular_Expressions.ipynb) | `re.search`/`findall`/`sub`, groups, greedy vs lazy |
+| [Dates and times](notebooks/Dates_and_Times.ipynb) | `datetime`, `strftime`/`strptime`, `timedelta`, time zones |
+| [Type hints](notebooks/Type_Hints.ipynb) | annotations, `list[int]`, `X \| None`, what is and is not enforced |
+| [Testing](notebooks/Testing.ipynb) | `assert`, testable functions, edge cases, `unittest` |
 
-### 4. The data stack
+### 4. Object-oriented programming
+| Notebook | Covers |
+|--|--|
+| [OOP 1](notebooks/Oops-1.ipynb) | classes, objects, methods |
+| [OOP 2](notebooks/Oops-2.ipynb) | constructors, magic methods, `self` |
+| [OOP 3](notebooks/Oops-3.ipynb) → [3 updated](notebooks/Oops-3-updated.ipynb) | attribute access, reference variables, pass by reference, mutability |
+| [OOP 4](notebooks/Oops-4.ipynb) | encapsulation, collections of objects, static vs instance variables |
+| [OOP 5](notebooks/Oops-5.ipynb) | aggregation, inheritance, class diagrams, `super` |
+| [OOP 6](notebooks/Oops-6.ipynb) | types of inheritance, polymorphism, abstraction |
+| [OOP design in practice](notebooks/OOP_Design_in_Practice.ipynb) | `@dataclass`, dunder methods, `@property`, composition over inheritance, `Protocol`, ABCs |
+
+### 5. Under the hood
+| Notebook | Covers |
+|--|--|
+| [How CPython runs your code](notebooks/CPython_Internals_and_Concurrency.ipynb) | bytecode, reference counting, the GIL, threads vs processes, race conditions |
+| [Is Python async?](notebooks/Asyncio_Is_Python_Async.ipynb) | coroutines, the event loop, `gather`, blocking calls, when async helps |
+| [Decorators in real applications](notebooks/Decorators_in_Real_Applications.ipynb) | timing, retry, caching, route registration, access control |
+
+### 6. The data stack
 | Notebook | Covers |
 |--|--|
 | [NumPy](notebooks/Numpy_Notes.ipynb) | arrays, dtypes, shapes, broadcasting, vectorised math |
@@ -68,7 +96,7 @@ Work top to bottom. Each notebook is self-contained, so you can also jump straig
 | [Matplotlib](notebooks/Matplotlib.ipynb) | figures, axes, line/bar/scatter, labels and legends |
 | [Seaborn 1](notebooks/Seaborn%201.ipynb) → [2](notebooks/Seaborn%202.ipynb) → [3](notebooks/Seaborn%203.ipynb) → [4](notebooks/Seaborn%204.ipynb) | statistical plots, distributions, categorical plots, heatmaps |
 
-### 5. Runnable scripts
+### 7. Runnable scripts
 Algorithms and small programs in [`scripts/`](scripts/) — searching, sorting, recursion, CLIs, threading, `enum`. The full index with one-line descriptions and how to run each one is in [`docs/scripts.md`](docs/scripts.md).
 
 ---
