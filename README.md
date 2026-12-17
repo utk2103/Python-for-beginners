@@ -109,7 +109,6 @@ Algorithms and small programs in [`scripts/`](scripts/) — searching, sorting, 
 Python-for-beginners/
 ├── notebooks/                 # Interactive lessons, one topic per notebook
 ├── scripts/                   # Standalone runnable .py files
-├── Decorators & Namespaces/   # Decorator + scope notebook
 ├── data/                      # Small sample files (txt, json, pkl) for practice
 ├── docs/                      # Extra guides (pdf2docx setup, Tower of Hanoi visual)
 ├── resources/                 # Reference PDFs, cheat sheets, notes
