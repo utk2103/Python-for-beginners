@@ -24,3 +24,12 @@ jobs:
 
       - name: Tests
         run: python -m unittest discover tests -v
+
+      - name: Changed notebooks run top to bottom
+        run: |
+          if git diff --quiet --diff-filter=AMR origin/${{ github.base_ref }}...HEAD -- '*.ipynb'; then
+            echo "No notebooks changed."
+            exit 0
+          fi
+          pip install -q -r requirements.txt nbconvert ipykernel
+          python .github/run_notebooks.py --base origin/${{ github.base_ref }}
