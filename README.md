@@ -97,6 +97,7 @@ No install needed: the **Open in Colab** badge next to a notebook runs it in you
 | [Pandas](notebooks/Pandas_Notes.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/utk2103/Python-for-beginners/blob/main/notebooks/Pandas_Notes.ipynb) | Series/DataFrame, selection, cleaning, grouping |
 | [Matplotlib](notebooks/Matplotlib.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/utk2103/Python-for-beginners/blob/main/notebooks/Matplotlib.ipynb) | figures, axes, line/bar/scatter, labels and legends |
 | [Seaborn 1](notebooks/Seaborn%201.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/utk2103/Python-for-beginners/blob/main/notebooks/Seaborn%201.ipynb) → [2](notebooks/Seaborn%202.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/utk2103/Python-for-beginners/blob/main/notebooks/Seaborn%202.ipynb) → [3](notebooks/Seaborn%203.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/utk2103/Python-for-beginners/blob/main/notebooks/Seaborn%203.ipynb) → [4](notebooks/Seaborn%204.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/utk2103/Python-for-beginners/blob/main/notebooks/Seaborn%204.ipynb) | statistical plots, distributions, categorical plots, heatmaps |
+| [Files and folders with pathlib](notebooks/Pathlib.ipynb) | Building paths with `/`, checking existence, reading/writing text, and finding files with `glob`. |
 
 ### 7. Runnable scripts
 Algorithms and small programs in [`scripts/`](scripts/) — searching, sorting, recursion, CLIs, threading, `enum`. The full index with one-line descriptions and how to run each one is in [`docs/scripts.md`](docs/scripts.md).
@@ -138,3 +139,4 @@ Stuck on a lesson or not sure where to start? Ask in [Discussions](https://githu
 ## License
 
 [Apache License 2.0](LICENSE).
+
