@@ -47,7 +47,8 @@ No install needed: the **Open in Colab** badge next to a notebook runs it in you
 | [Conditionals and booleans](notebooks/Conditionals%20and%20booleans.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/utk2103/Python-for-beginners/blob/main/notebooks/Conditionals%20and%20booleans.ipynb) | `if`/`elif`/`else`, truthiness, comparison chaining |
 | [Loops and iterators](notebooks/Loops%20and%20iterators.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/utk2103/Python-for-beginners/blob/main/notebooks/Loops%20and%20iterators.ipynb) | `for`, `while`, `range`, iterators vs iterables |
 | [Functions](notebooks/Function.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/utk2103/Python-for-beginners/blob/main/notebooks/Function.ipynb) | arguments, defaults, return values, scope |
-| [Lambda functions](notebooks/Lambda%20function.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/utk2103/Python-for-beginners/blob/main/notebooks/Lambda%20function.ipynb) | anonymous functions, `map`/`filter`/`sorted(key=…)` |
+| [Lambda functions](notebooks/Lambda%20function.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/utk2103/Python-for-beginners/blob/main/notebooks/Lambda%20function.ipynb) | anonymous functions, `map`/`filter`/`sorted(key=...)` |
+| [Recursion](notebooks/Recursion.ipynb) | Base cases, tracing calls, nested data, and memoization with `functools.lru_cache`. |
 
 ### 2. Data structures
 | Notebook | Covers |
