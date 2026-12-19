@@ -22,3 +22,5 @@ in their header. Run them from the repo root.
 | [`pdf2doc.py`](../scripts/pdf2doc.py) | PDF → DOCX converter using the `pdf2docx` library. Converts a hard-coded `ListsOfInbuiltMethods.pdf` in the current working directory to `ListsOfInbuiltMethods.docx`. | `pip install pdf2docx` then `python scripts/pdf2doc.py` (from a CWD containing the PDF) |
 | [`qr_code_generator.py`](../scripts/qr_code_generator.py) | CLI that turns a text string or URL into a QR code PNG; refuses to overwrite an existing output file. | `pip install "qrcode[pil]"` then `python scripts/qr_code_generator.py "https://example.com" -o qr.png` |
 | [`toh.py`](../scripts/toh.py) | Towers of Hanoi: prompts for a disk count and prints each `move X to Y` step via the classic three-peg recursion. | `python scripts/toh.py` (interactive) |
+| [`todo.py`](../scripts/todo.py) | To-do list CLI with JSON storage: `add`, `list` (`--pending`), `done`, and `remove` subcommands. | `python scripts/todo.py --help` |
+
