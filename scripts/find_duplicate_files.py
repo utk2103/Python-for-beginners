@@ -31,12 +31,17 @@ def file_hash(path):
 
 def iter_files(root):
     """Yield every regular file under root, skipping noisy directories."""
-    for entry in sorted(root.iterdir(), key=lambda p: p.name.lower()):
+    try:
+        entries = sorted(root.iterdir(), key=lambda p: p.name.lower())
+    except OSError as error:
+        print(f"warning: could not read {root}: {error}", file=sys.stderr)
+        return
+    for entry in entries:
         if entry.is_dir() and not entry.is_symlink():
             if entry.name in SKIP_DIRS:
                 continue
             yield from iter_files(entry)
-        elif entry.is_file():
+        elif entry.is_file() and not entry.is_symlink():
             yield entry
 
 
