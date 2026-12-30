@@ -12,14 +12,14 @@ import argparse
 import sys
 from pathlib import Path
 
-# Folders that are almost never interesting in a beginner's tree view.
-SKIP_DIRS = {"__pycache__", ".git", "venv", ".venv", "node_modules"}
+# Names that are almost never interesting in a beginner's tree view.
+SKIP_NAMES = {"__pycache__", ".git", ".ipynb_checkpoints", ".DS_Store", "venv", ".venv", "node_modules"}
 
 
 def sorted_entries(path):
     """Return path's entries, directories first, then alphabetically."""
     try:
-        entries = [entry for entry in path.iterdir() if entry.name not in SKIP_DIRS]
+        entries = [entry for entry in path.iterdir() if entry.name not in SKIP_NAMES]
     except PermissionError:
         print(f"{path}: permission denied", file=sys.stderr)
         return []
