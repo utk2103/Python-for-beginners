@@ -1,0 +1,11 @@
+2026-12-19 09:00:01 INFO Application started
+2026-12-19 09:00:02 DEBUG Loading configuration
+2026-12-19 09:00:03 INFO User signed in
+2026-12-19 09:00:04 WARNING Cache is almost full
+2026-12-19 09:00:05 INFO User signed in
+2026-12-19 09:00:06 ERROR Database connection failed
+2026-12-19 09:00:07 INFO Retrying database connection
+2026-12-19 09:00:08 ERROR Database connection failed
+this line is malformed and should be counted separately
+2026-12-19 09:00:09 CRITICAL Database unavailable
+2026-12-19 09:00:10 INFO Application stopped

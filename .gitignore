@@ -1,0 +1,8 @@
+# Local data files created while running the example scripts.
+# The to-do list CLI (scripts/todo.py) stores tasks in todo.json
+# in the current working directory by default; do not commit it.
+todo.json
+
+
+
+
