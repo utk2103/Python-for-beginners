@@ -12,12 +12,19 @@ from pathlib import Path
 # Every entry allowed at the repo root. Adding one is a structural change.
 TOP_LEVEL = {
     ".github", ".gitignore", "CONTRIBUTING.md", "LICENSE", "README.md",
-    "requirements.txt", "data", "Decorators & Namespaces", "docs",
+    "requirements.txt", "data", "docs",
     "notebooks", "resources", "scripts", "tests",
 }
 # Which extension belongs in which directory, and how deep a new file may sit.
 DIR_RULES = {"scripts": ".py", "notebooks": ".ipynb", "docs": ".md", "tests": ".py"}
-FREEFORM = {"data", "resources", "Decorators & Namespaces", ".github"}
+FREEFORM = {"data", "resources", ".github"}
+# Moves a maintainer agreed to in an issue, as (old path, new path).
+APPROVED_MOVES = {
+    # Issue #26
+    ("notebooks/Untitled.ipynb", "notebooks/Conditionals_and_Patterns.ipynb"),
+    ("notebooks/pc_list.ipynb", "notebooks/Lists.ipynb"),
+    ("Decorators & Namespaces/Decorators & Namespaces.ipynb", "notebooks/Decorators_and_Namespaces.ipynb"),
+}
 
 IMPORT_ALIASES = {
     "cv2": "opencv-python", "PIL": "pillow", "sklearn": "scikit-learn",
@@ -75,7 +82,7 @@ def check_structure(changes):
         if status in "AR" and top not in TOP_LEVEL:
             fail(target, f"new top-level entry '{top}'. Put it in one of: {', '.join(sorted(DIR_RULES))}")
             continue
-        if status == "R":
+        if status == "R" and tuple(paths) not in APPROVED_MOVES:
             fail(target, f"renamed/moved from '{paths[0]}'. Open an issue first — moves break links in the docs and notebooks")
         if status == "D":
             fail(target, "deleted. Deletions need a maintainer's sign-off; open an issue instead")
@@ -197,6 +204,10 @@ def selftest():
     errors.clear()
     check_structure([("A", ["scripts/ok.py"]), ("M", ["README.md"])])
     assert not errors, errors
+    check_structure([("R", ["notebooks/pc_list.ipynb", "notebooks/Lists.ipynb"])])
+    assert not errors, errors
+    check_structure([("R", ["notebooks/Lists.ipynb", "notebooks/Other.ipynb"])])
+    assert len(errors) == 1, errors
     print("selftest ok")
 
 
